@@ -23,8 +23,6 @@
 | Проект | Описание |
 | :--- | :--- |
 | [Аналитика населения муниципалитетов](https://github.com/mashka-antonova/municipal-population-analytics) | Мониторинг численности населения, географическая визуализация и прогнозирование. FastAPI · PostgreSQL/PostGIS · React |
-| [Демографическая статистика](https://github.com/mashka-antonova/python-demographic-statistics) | Анализ CSV, описательная статистика и поиск выбросов по межквартильному размаху. Python |
-| [Демографический дашборд](https://github.com/mashka-antonova/demographic-dashboard-design) | Прототип интерфейса для визуализации демографических данных. React · TypeScript |
 
 ### <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/flask.svg" width="24" height="24" alt=""> В разработке
 
