@@ -1,6 +1,8 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Мария Антонова — аналитика данных, статистика и программирование" width="100%">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/banner-light.png">
+  <img alt="Пиксельная лаборатория Маши — Бубльгум и рыжий кот исследуют данные" src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/banner-light.png" width="100%">
+</picture>
 
 ## Привет, я Маша! 👋
 
