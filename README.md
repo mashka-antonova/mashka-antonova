@@ -4,11 +4,11 @@
   <img alt="Пиксельная лаборатория Маши — Бубльгум и рыжий кот исследуют данные" src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/banner-light.png" width="100%">
 </picture>
 
-## Привет, я Маша! 👋
+## Привет, я Маша! <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/heart.svg" width="26" height="26" alt="">
 
 Я студентка 2-го курса **МГТУ им. Н. Э. Баумана**. Развиваюсь в аналитике данных: люблю исследовать данные, искать закономерности и делать обоснованные выводы. Сейчас работаю над портфолио и готовлюсь к стажировке аналитика данных.
 
-## 🛠 Технологии
+## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/disk.svg" width="28" height="28" alt=""> Технологии
 
 | Направление | Инструменты |
 | :--- | :--- |
@@ -18,7 +18,7 @@
 | Разработка | `C` · `C++` · `C#` · `Qt` |
 | Контроль версий | `Git` · `GitHub` |
 
-## 📊 Избранные проекты
+## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/folder.svg" width="28" height="28" alt=""> Избранные проекты
 
 | Проект | Описание |
 | :--- | :--- |
@@ -26,7 +26,7 @@
 | [Демографическая статистика](https://github.com/mashka-antonova/python-demographic-statistics) | Анализ CSV, описательная статистика и поиск выбросов по межквартильному размаху. Python |
 | [Демографический дашборд](https://github.com/mashka-antonova/demographic-dashboard-design) | Прототип интерфейса для визуализации демографических данных. React · TypeScript |
 
-### В разработке
+### <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/flask.svg" width="24" height="24" alt=""> В разработке
 
 **Аналитика розничной торговли** — Python и PostgreSQL
 
@@ -34,7 +34,7 @@
 
 _Репозиторий будет опубликован после подготовки проекта._
 
-## 📚 Учебные работы
+## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/books.svg" width="28" height="28" alt=""> Учебные работы
 
 ### Python — анализ данных
 
@@ -70,17 +70,21 @@ _Репозиторий будет опубликован после подго�
 
 [**Практикум по C#**](https://github.com/mashka-antonova/csharp-coursework) — библиотека векторов и модульное тестирование, асинхронная симуляция склада, университетская информационная система с EF Core и PostgreSQL.
 
-## 💻 Другие проекты
+## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/terminal.svg" width="28" height="28" alt=""> Другие проекты
 
 - [Веб-проект «Морской бой»](https://github.com/mashka-antonova/django-sea-battle) — Django, регистрация и авторизация пользователей.
 
-## 🔍 Интересы
+## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/star.svg" width="28" height="28" alt=""> Интересы
 
 - Продуктовая аналитика
 - Покупательское поведение и аналитика розничной торговли
 - Статистика и эксперименты
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/day.svg">
+  <img alt="" src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/day.svg" width="100%">
+</picture>
 
 <div align="center">
   <sub>Исследую данные, чтобы понимать, а не просто считать.</sub>
