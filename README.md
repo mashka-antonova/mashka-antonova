@@ -68,6 +68,10 @@ _The project is in progress; its repository will be published when ready. / Пр
 
 </details>
 
+### C# / .NET — Software development / Разработка
+
+[**C# Coursework**](https://github.com/mashka-antonova/csharp-coursework) — MathVector library and xUnit tests, asynchronous warehouse order simulation, university management with EF Core and PostgreSQL. / Библиотека векторов и тестирование, асинхронная симуляция склада, университетская информационная система с PostgreSQL.
+
 ## 💻 Other projects · Другие проекты
 
 - [Sea Battle Web Project](https://github.com/mashka-antonova/django-sea-battle) — Django web project with account registration and authentication / Веб-проект Django с регистрацией и авторизацией.
