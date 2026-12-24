@@ -38,6 +38,12 @@ _The project is in progress; its repository will be published when ready. / Пр
 
 ## 📚 University coursework · Учебные работы
 
+### Python — Data analytics / Анализ данных
+
+[**Python Data Analytics Coursework**](https://github.com/mashka-antonova/python-data-analytics-coursework) — five Jupyter notebooks: exploratory data analysis (hotel bookings, ships, Iris), clustering and linear regression. / Пять ноутбуков: исследовательский анализ данных, кластеризация и линейная регрессия.
+
+[Lab 01 · Descriptive Statistics](https://github.com/mashka-antonova/python-demographic-statistics) — separate Python project / Отдельный проект по описательной статистике.
+
 <details>
 <summary><b>C & C++ / Qt — 9 repositories · 9 репозиториев</b></summary>
 
