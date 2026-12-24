@@ -6,7 +6,7 @@
 
 ## Привет, я Маша! <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/heart.svg" width="26" height="26" alt="">
 
-Я студентка 2-го курса **МГТУ им. Н. Э. Баумана**. Развиваюсь в аналитике данных: люблю исследовать данные, искать закономерности и делать обоснованные выводы. Сейчас работаю над портфолио и готовлюсь к стажировке аналитика данных.
+Я студентка 2-го курса **МГТУ им. Н. Э. Баумана**. Развиваюсь в аналитике данных: очень люблю исследовать данные, искать закономерности и делать обоснованные выводы. Сейчас работаю над портфолио и готовлюсь к стажировке аналитика данных.
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/disk.svg" width="28" height="28" alt=""> Технологии
 
@@ -15,7 +15,7 @@
 | Анализ данных | `Python` · `Pandas` · `NumPy` · `Jupyter` |
 | Базы данных | `SQL` · `PostgreSQL` |
 | Визуализация | `Matplotlib` · `Seaborn` |
-| Разработка | `C` · `C++` · `C#` · `Qt` |
+| Разработка | `C` · `C++` · `C#` · `Python` · `Qt` |
 | Контроль версий | `Git` · `GitHub` |
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/folder.svg" width="28" height="28" alt=""> Избранные проекты
@@ -76,9 +76,8 @@ _Репозиторий будет опубликован после подго�
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/star.svg" width="28" height="28" alt=""> Интересы
 
-- Продуктовая аналитика
-- Покупательское поведение и аналитика розничной торговли
-- Статистика и эксперименты
+Мне интересны самые разные направления IT, но больше всего удовольствия я получаю от работы с данными.   
+Люблю математику и изучать закономерности в поведении людей. Особенно меня вдохновляют возможности нейросетей, рекомендательных систем и автоматизации.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/night.svg">
