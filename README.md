@@ -22,9 +22,9 @@ I'm a second-year student at **Bauman Moscow State Technical University**, devel
 
 | Project / Проект | Description / Описание |
 | :--- | :--- |
-| [Demographic Statistics](https://github.com/mashka-antonova/Russia-s-demographic-statistics) | Python application for CSV processing and descriptive statistics: percentiles, variance and IQR-based outlier detection.<br>Обработка CSV и расчёт описательных статистик, включая перцентили, дисперсию и выбросы по IQR. |
-| [Demographic Analytics Dashboard](https://github.com/mashka-antonova/DemographicAnalyticsDashboarDesign) | Interface prototype for demographic data visualization.<br>Прототип интерфейса для визуализации демографических данных. |
-| [University Projects: Calculator](https://github.com/mashka-antonova/calculator) | C++ / Qt application with expression parsing and object-oriented design.<br>Приложение на C++ / Qt с разбором выражений и объектно-ориентированной архитектурой. |
+| [Municipal Population Analytics](https://github.com/mashka-antonova/municipal-population-analytics) | Municipal population statistics, geographic visualization and forecasting. FastAPI · PostgreSQL/PostGIS · React.<br>Мониторинг и прогнозирование численности населения муниципалитетов. |
+| [Demographic Statistics](https://github.com/mashka-antonova/python-demographic-statistics) | Python application for CSV analysis, descriptive statistics and IQR-based outlier detection.<br>Анализ CSV, описательная статистика и поиск выбросов. |
+| [Demographic Analytics Dashboard](https://github.com/mashka-antonova/demographic-dashboard-design) | React / TypeScript frontend prototype for demographic data visualization.<br>Прототип интерфейса демографической аналитики. |
 
 ### Currently building · В разработке
 
@@ -35,6 +35,36 @@ Retail data exploration, database modeling and analysis of customer behavior and
 Исследование данных розничной торговли, моделирование базы данных и анализ покупательского поведения и промоакций на датасете Dunnhumby *The Complete Journey*.
 
 _The project is in progress; its repository will be published when ready. / Проект в разработке, репозиторий будет опубликован после подготовки._
+
+## 📚 University coursework · Учебные работы
+
+<details>
+<summary><b>C & C++ / Qt — 9 repositories · 9 репозиториев</b></summary>
+
+### C — Procedural programming / Процедурное программирование
+
+| Repository / Репозиторий | Topic / Тема |
+| :--- | :--- |
+| [Number Base Converter](https://github.com/mashka-antonova/c-qt-number-base-converter) | Конвертер систем счисления · C · Qt · Lab 1 |
+| [Demographic CSV Analysis](https://github.com/mashka-antonova/c-qt-demographic-csv-analysis) | Анализ демографических данных CSV · C · Qt · Lab 2 |
+| [Demographic Data Visualization](https://github.com/mashka-antonova/c-qt-demographic-charts) | Визуализация демографических данных · C · Qt · Lab 3 |
+| [3D Scene Viewer — Procedural](https://github.com/mashka-antonova/c-qt-3d-scene-viewer) | Просмотрщик 3D-сцен — процедурный подход · C · Qt · Lab 4 |
+
+### C++ — Object-oriented programming / ООП
+
+| Repository / Репозиторий | Topic / Тема |
+| :--- | :--- |
+| [Geometric Shape Manager](https://github.com/mashka-antonova/cpp-oop-shape-manager) | Коллекция геометрических фигур · C++ · Qt · OOP Lab 1 |
+| [Generic Matrix Library](https://github.com/mashka-antonova/cpp-oop-matrix-library) | Шаблонная библиотека матриц · C++ · Qt · OOP Lab 2 |
+| [3D Scene Viewer — Object-Oriented](https://github.com/mashka-antonova/cpp-oop-3d-scene-viewer) | Просмотрщик 3D-сцен — объектный подход · C++ · Qt · OOP Lab 4 |
+| [Elevator Simulator](https://github.com/mashka-antonova/cpp-qt-elevator-simulator) | Симулятор лифта · C++ · Qt · OOP Lab 5 |
+| [Expression Calculator](https://github.com/mashka-antonova/cpp-qt-expression-calculator) | Калькулятор выражений · C++ · Qt |
+
+</details>
+
+## 💻 Other projects · Другие проекты
+
+- [Sea Battle Web Project](https://github.com/mashka-antonova/django-sea-battle) — Django web project with account registration and authentication / Веб-проект Django с регистрацией и авторизацией.
 
 ## 🔍 Areas of interest · Интересы
 
