@@ -83,6 +83,3 @@ _Уже доступны скрипты загрузки, схема базы д
   <img alt="" src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/day.svg" width="100%">
 </picture>
 
-<div align="center">
-  <sub>Исследую данные, чтобы понимать, а не просто считать.</sub>
-</div>
