@@ -26,11 +26,11 @@
 
 ### <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/flask.svg" width="24" height="24" alt=""> В разработке
 
-**Аналитика розничной торговли** — Python и PostgreSQL
+[**Аналитика розничной торговли**](https://github.com/mashka-antonova/grocery-retail-analytics) — Python и PostgreSQL
 
 Исследование данных розничной торговли, моделирование базы данных, анализ покупательского поведения и промоакций на датасете Dunnhumby *The Complete Journey*.
 
-_Репозиторий будет опубликован после подготовки проекта._
+_Уже доступны скрипты загрузки, схема базы данных и отчёт о качестве данных._
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/books.svg" width="28" height="28" alt=""> Учебные работы
 
