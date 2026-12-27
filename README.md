@@ -80,9 +80,7 @@ _Уже доступны скрипты загрузки, схема базы д
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/star.svg" width="28" height="28" alt=""> Интересы
 
-Мне интересны самые разные направления IT, но больше всего удовольствия я получаю от работы с данными.   
-Люблю математику и изучать закономерности в поведении людей. Особенно меня вдохновляют возможности нейросетей, рекомендательных систем и автоматизации.
-
+я люблю почти все что связано с ии, математикой, технологиями , данными и поведением людей
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/night.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/day.svg">
