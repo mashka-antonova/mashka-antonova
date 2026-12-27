@@ -26,6 +26,12 @@
 
 ### <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/flask.svg" width="24" height="24" alt=""> В разработке
 
+**DAIL** — приложение для анализа CSV-файлов на Windows
+
+В DAIL можно проверить качество данных, задать вопрос по таблице и открыть исходные строки, чтобы сверить расчёт. Для каждой версии данных сохраняется своя история вопросов и проверок.
+
+_Репозиторий пока закрыт._
+
 [**Аналитика розничной торговли**](https://github.com/mashka-antonova/grocery-retail-analytics) — Python и PostgreSQL
 
 Исследование данных розничной торговли, моделирование базы данных, анализ покупательского поведения и промоакций на датасете Dunnhumby *The Complete Journey*.
