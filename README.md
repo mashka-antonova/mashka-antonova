@@ -74,10 +74,6 @@ _Уже доступны скрипты загрузки, схема базы д
 
 [**Практикум по C#**](https://github.com/mashka-antonova/csharp-coursework) — библиотека векторов и модульное тестирование, асинхронная симуляция склада, университетская информационная система с EF Core и PostgreSQL.
 
-## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/terminal.svg" width="28" height="28" alt=""> Другие проекты
-
-- [Веб-проект «Морской бой»](https://github.com/mashka-antonova/django-sea-battle) — Django, регистрация и авторизация пользователей.
-
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/star.svg" width="28" height="28" alt=""> Интересы
 
 я люблю почти все что связано с ии, математикой, технологиями , данными и поведением людей
