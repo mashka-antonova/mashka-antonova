@@ -20,11 +20,6 @@
 
 ## <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/folder.svg" width="28" height="28" alt=""> Избранные проекты
 
-<a href="https://github.com/mashka-antonova/mashka-antonova/blob/main/projects/dail/README.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/projects/dail/DAIL-dark.png">
-  <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/projects/dail/DAIL-light.png" alt="DAIL — открыть обзор приложения" width="420">
-</picture></a>
-
 | Проект | Описание |
 | :--- | :--- |
 | [**DAIL**](https://github.com/mashka-antonova/DAIL) · [Обзор](https://github.com/mashka-antonova/mashka-antonova/blob/main/projects/dail/README.md) | Приложение с ИИ-помощником для анализа CSV. Проверка качества, сравнение версий и вопросы по данным на обычном языке. **Python · DuckDB · React · TypeScript · Codex** |
