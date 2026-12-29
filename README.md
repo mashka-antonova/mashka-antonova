@@ -27,7 +27,7 @@
 
 | Проект | Описание |
 | :--- | :--- |
-| [**DAIL**](https://github.com/mashka-antonova/mashka-antonova/blob/main/projects/dail/README.md) | Приложение с ИИ-помощником для анализа CSV. Проверка качества, сравнение версий и вопросы по данным на обычном языке. **Python · DuckDB · React · TypeScript · Codex** |
+| [**DAIL**](https://github.com/mashka-antonova/DAIL) · [Обзор](https://github.com/mashka-antonova/mashka-antonova/blob/main/projects/dail/README.md) | Приложение с ИИ-помощником для анализа CSV. Проверка качества, сравнение версий и вопросы по данным на обычном языке. **Python · DuckDB · React · TypeScript · Codex** |
 | [Аналитика населения муниципалитетов](https://github.com/mashka-antonova/municipal-population-analytics) | Мониторинг численности населения, географическая визуализация и прогнозирование. FastAPI · PostgreSQL/PostGIS · React |
 
 ### <img src="https://raw.githubusercontent.com/mashka-antonova/mashka-antonova/main/assets/pixels/flask.svg" width="24" height="24" alt=""> В разработке
