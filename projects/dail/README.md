@@ -30,6 +30,6 @@
 | ИИ-помощник | OpenAI Codex |
 | Сборка и тестирование | Node.js · pnpm · Playwright |
 
-_Исходный код пока закрыт._
+[Исходный код и инструкция по запуску](https://github.com/mashka-antonova/DAIL)
 
 [← Вернуться в профиль](https://github.com/mashka-antonova)
